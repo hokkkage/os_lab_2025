@@ -1,7 +1,19 @@
-
 /lab2/src/build/
 /lab3/src/*.o
 /lab3/src/sequential_min_max
 /lab3/src/parallel_min_max
 /lab3/src/run_sequential
 /lab3/src/result_*.txt
+
+# Lab 4 binaries
+lab4/src/parallel_min_max
+lab4/src/process_memory
+lab4/src/parallel_sum
+lab4/src/psum
+lab4/src/zombie
+
+# Object files
+*.o
+
+# Temporary results
+lab4/src/result_*.txt
